@@ -45,8 +45,9 @@
                 <span class="date">October 2026 – Ongoing</span>
             </div>
             <p class="entry-meta"><a href="https://odtu.github.io/" target="_blank" rel="noopener noreferrer">METU Power Lab</a> · <span class="muted">Private repository</span></p>
-            <p>An axial-flux motor whose stator windings are traces on a 12-layer PCB, with the whole motor driver on a bay of the same board. The driver has three TI LMG2100 GaN half-bridges switching at 100 kHz (8.7 A rms, 15.4 A peak per phase), an STM32G491 MCU, linear Hall sensors plus an index Hall for the absolute rotor angle, CAN FD and an isolated USB-C debugger.</p>
-            <p>Power comes from a 12 V input with reverse-polarity and hot-swap protection, or from a USB-C PD charger. The rev A board (75 × 107.5 mm, 221 parts on both sides) is fully routed with a clean DRC.</p>
+            <p>A gimbal motor whose 3-phase stator winding is copper in all layers of an 8-layer PCB (112 turns per phase in series, star connected on the board), with the whole motor driver on a bay of the same board. The coreless stator has no cogging; the rotor is a steel disc with 28 magnets, giving 0.25 N·m peak torque at 20 V.</p>
+            <p>The driver has three TI LMG2100 GaN half-bridges switching at 100 kHz, each with a current-sense shunt, an STM32G491 MCU, an inductive encoder printed on the stator inside the winding that gives the absolute rotor angle at power-up, CAN, an IMU, temperature sensors and an isolated USB-C port with an on-board debugger. Power comes from a 12–20 V input with reverse-polarity and hot-swap protection, or from a USB-C PD charger.</p>
+            <p>The rev A board (124 × 96 mm, 213 parts on both sides) passed DRC and a full design review and was sent for manufacturing in December 2026. Assembly and bring-up are next.</p>
         </div>
 
         <h2>Past Projects</h2>
