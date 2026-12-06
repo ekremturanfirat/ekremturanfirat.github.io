@@ -7,7 +7,7 @@ Plain HTML + CSS. No frameworks, no build step. Push to `main` and GitHub Pages 
 ```
 style.css                 ← the only stylesheet, shared by every page
 index.html                ← home
-avatar-illustration.jpg   ← drawing on the home page (the CV uses cv/avatar.jpg)
+avatar-photo.jpg          ← photo on the home page (the CV uses cv/avatar.jpg)
 cv/index.html
 projects/index.html
 repositories/index.html   ← redirects to /projects/ (old link)
